@@ -3,61 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>臨床古典対訳文庫</title>
-<meta name="claude:search" content="近代以降の医学の古典を、原文と日本語訳の対訳で読む図書室のトップページ。邦訳や文庫のない作品を中心に、書棚から作品を選んで読む。病棟を描いた挿絵と、刊行済み・準備中の作品の一覧がある。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Shippori+Mincho:wght@500;700;800&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<title>臨床古典対訳文庫 · Bedside Classics</title>
+<meta name="description" content="医学史上の古典を英日対訳で読む図書室。ピーボディ『患者のケア』ほか。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><a href="index.html"><b>臨床古典対訳文庫</b></a><span>Bedside Classics</span></header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><span class="mark">臨</span><span><b>臨床古典対訳文庫</b><i>Bedside Classics</i></span></a>
+<a class="navlink" href="index.html#index">著者一覧</a>
+<nav class="crumb" aria-label="現在地"></nav>
+</div></header>
 
-<section class="hero band">
-<div class="wrap">
+<section class="hero"><div class="wrap">
 <div>
-<h1>臨床古典対訳文庫</h1>
-<div class="en">Bedside Classics in Translation</div>
-<p class="lede">病む人の傍らに立った医師たちの言葉を、原文と日本語で並べて読む図書室です。まだ日本語で読めない作品、文庫で手に取れない作品から訳していきます。</p>
+<p class="eyebrow">Index · 著者で読む</p>
+<h1>臨床古典対訳文庫<span class="count">/ 4</span></h1>
+<p class="sub">Bedside Classics in Translation</p>
+<p class="lede">病む人の傍らに立った医師たちの言葉を、原文と日本語で並べて読む図書室です。まだ日本語で読めない作品、文庫で手に取れない作品から一冊ずつ訳していきます。</p>
+<div class="finder">
+<label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="著者・作品名・主題…" aria-label="著者・作品名・主題で探す"></label>
+<div class="tabs" role="group" aria-label="状態"><button data-r="all" aria-pressed="true">すべて 4</button><button data-r="1" aria-pressed="false">読める 1</button><button data-r="0" aria-pressed="false">準備中 3</button></div>
 </div>
-<svg viewBox="0 0 560 360" role="img" aria-label="窓から光の差す病棟と、ベッドの脇に置かれた開いた本の挿絵">
-<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9d6"/><stop offset="1" stop-color="#ffffff" stop-opacity=".5"/></linearGradient></defs>
-<rect width="560" height="360" fill="#8e1024"/>
-<rect y="250" width="560" height="110" fill="#6a0a1b"/>
-<g fill="url(#w)" opacity=".85"><rect x="60" y="36" width="70" height="150" rx="35"/><rect x="245" y="36" width="70" height="150" rx="35"/><rect x="430" y="36" width="70" height="150" rx="35"/></g>
-<g fill="#fff" opacity=".07"><polygon points="60,186 130,186 200,250 80,250"/><polygon points="245,186 315,186 385,250 265,250"/></g>
-<g><rect x="70" y="196" width="9" height="80" fill="#fff"/><rect x="74" y="220" width="200" height="30" rx="6" fill="#fff"/><rect x="74" y="246" width="200" height="10" fill="#f0d2cc"/><rect x="86" y="208" width="48" height="18" rx="9" fill="#f9f1f0"/><rect x="266" y="252" width="7" height="26" fill="#fff"/><ellipse cx="172" cy="284" rx="110" ry="7" fill="#000" opacity=".2"/></g>
-<g><rect x="330" y="226" width="110" height="10" rx="2" fill="#3a0610"/><rect x="336" y="236" width="6" height="50" fill="#3a0610"/><rect x="428" y="236" width="6" height="50" fill="#3a0610"/>
-<path d="M346 224 q30 -16 39 -2 q9 -14 39 2 v-4 q-30 -14 -39 0 q-9 -14 -39 0z" fill="#fff"/><path d="M385 222 v-16" stroke="#fff" stroke-width="1.5"/></g>
-<text x="385" y="318" fill="#fff" opacity=".85" font-family="EB Garamond,serif" font-style="italic" font-size="16" text-anchor="middle">for the healing of the nations</text>
-</svg>
+<div class="chips" role="group" aria-label="時代"><button data-c="17" aria-pressed="false">十七世紀 <small>1</small></button><button data-c="18" aria-pressed="false">十八世紀 <small>2</small></button><button data-c="20" aria-pressed="false">二十世紀 <small>1</small></button></div>
 </div>
-</section>
+<figure class="frontis"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Hippocrates.jpg" alt="ヒポクラテスの肖像版画"><figcaption><q lang="grc">Ὁ βίος βραχύς, ἡ δὲ τέχνη μακρή.</q><span class="ja">人生は短く、術は長い。 ヒポクラテス『箴言』1.1</span><a class="credit" href="https://commons.wikimedia.org/wiki/File:Hippocrates.jpg">ヒポクラテス像 · 作者不詳の版画 · Public domain ↗</a></figcaption></figure>
+</div></section>
 
-<main class="band"><div class="wrap">
-<h2 style="margin-top:0">書棚</h2>
-<p class="ed">翻訳はClaudeによる試訳で、専門家の校閲を経ていません。原文はすべてパブリックドメインです。</p>
-<div class="shelf" id="shelf"></div>
-<h2>このあと並ぶ予定の本</h2>
-<p class="ed">2026年12月時点で、日本語の書籍として刊行されたものが見つからなかった作品です。</p>
-<div class="shelf" id="soon"></div>
+<section class="gallery"><div class="wrap">
+<p class="eyebrow">Portraits · 書棚に並ぶ人々</p>
+<div class="row"><a href="authors/percival.html"><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Portrait_of_T._Percival_Wellcome_M0014299.jpg/500px-Portrait_of_T._Percival_Wellcome_M0014299.jpg" alt="トマス・パーシヴァルの肖像" loading="lazy"></div><div class="nm">トマス・パーシヴァル</div><div class="yr">1740–1804</div></a><a href="authors/gregory.html"><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/John_Gregory_b1724.jpg/500px-John_Gregory_b1724.jpg" alt="ジョン・グレゴリーの肖像" loading="lazy"></div><div class="nm">ジョン・グレゴリー</div><div class="yr">1724–1773</div></a><a href="authors/sydenham.html"><div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Thomas_Sydenham_by_Mary_Beale.jpg/500px-Thomas_Sydenham_by_Mary_Beale.jpg" alt="トマス・シデナムの肖像" loading="lazy"></div><div class="nm">トマス・シデナム</div><div class="yr">1624–1689</div></a><a href="authors/peabody.html"><div class="ph"><div class="mono" style="width:100%;height:100%;font-size:72px">P</div></div><div class="nm">フランシス・W・ピーボディ</div><div class="yr">1881–1927</div></a></div>
+</div></section>
+
+<main class="index" id="index"><div class="wrap">
+<section class="group" data-c="17"><h2><span class="big">XVII</span><span class="lbl">十七世紀 — 1 名</span></h2><ul class="alist"><li class="" data-c="17" data-r="0" data-h="トマス・シデナム thomas sydenham 臨床医学 · 疫病論 ラテン語 医学観察(抄)observationes medicae"><a class="arow" href="authors/sydenham.html"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Thomas_Sydenham_by_Mary_Beale.jpg/500px-Thomas_Sydenham_by_Mary_Beale.jpg" alt="トマス・シデナムの肖像" loading="lazy"><div><h3>トマス・シデナム</h3><div class="en">Thomas Sydenham</div><div class="tags"><b>1624–1689</b>ラテン語 · 臨床医学 · 疫病論</div></div><div class="side"><span class="pill">準備中</span></div></a></li></ul></section><section class="group" data-c="18"><h2><span class="big">XVIII</span><span class="lbl">十八世紀 — 2 名</span></h2><ul class="alist"><li class="" data-c="18" data-r="0" data-h="トマス・パーシヴァル thomas percival 医の倫理 · 公衆衛生 英語 医の倫理medical ethics"><a class="arow" href="authors/percival.html"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Portrait_of_T._Percival_Wellcome_M0014299.jpg/500px-Portrait_of_T._Percival_Wellcome_M0014299.jpg" alt="トマス・パーシヴァルの肖像" loading="lazy"><div><h3>トマス・パーシヴァル</h3><div class="en">Thomas Percival</div><div class="tags"><b>1740–1804</b>英語 · 医の倫理 · 公衆衛生</div></div><div class="side"><span class="pill">準備中</span></div></a></li><li class="" data-c="18" data-r="0" data-h="ジョン・グレゴリー john gregory 医の倫理 · 医学教育 英語 医師の義務と資格についての講義lectures on the duties and qualifications of a physician"><a class="arow" href="authors/gregory.html"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/John_Gregory_b1724.jpg/500px-John_Gregory_b1724.jpg" alt="ジョン・グレゴリーの肖像" loading="lazy"><div><h3>ジョン・グレゴリー</h3><div class="en">John Gregory</div><div class="tags"><b>1724–1773</b>英語 · 医の倫理 · 医学教育</div></div><div class="side"><span class="pill">準備中</span></div></a></li></ul></section><section class="group" data-c="20"><h2><span class="big">XX</span><span class="lbl">二十世紀 — 1 名</span></h2><ul class="alist"><li class="feat" data-c="20" data-r="1" data-h="フランシス・w・ピーボディ francis weld peabody 内科学 · 医の倫理 英語 患者のケアthe care of the patient 医師と患者(残る3篇)doctor and patient"><a class="arow" href="authors/peabody.html"><div class="mono" aria-hidden="true">P</div><div><div class="fl">Featured · 注目の著者</div><h3>フランシス・W・ピーボディ</h3><div class="en">Francis Weld Peabody</div><blockquote><p class="o">The secret of the care of the patient is in caring for the patient.</p><p class="t">患者のケアの秘訣は、患者を思いやることにある。</p><cite>The Care of the Patient, 1927</cite></blockquote><div class="tags"><b>1881–1927</b>英語 · 内科学 · 医の倫理</div></div><div class="side">1 作品<br><span class="pill on">読める</span></div></a></li></ul></section>
+<p class="empty" id="empty" hidden>該当する著者が見つかりません。</p>
 </div></main>
-
-<footer class="band"><div class="wrap">臨床古典対訳文庫 · 試作版</div></footer>
-
+<footer><div class="wrap cols">
+<div><b>臨床古典対訳文庫</b>
+<p>病む人の傍らに立った医師たちの言葉を、原文と日本語で並べて読む図書室です。まだ日本語で読めない作品、文庫で手に取れない作品から訳しています。</p>
+<p>翻訳はClaudeによる試訳で、専門家の校閲を経ていません。誤りに気づいたら教えてください。</p></div>
+<div><p>原文はすべてパブリックドメインです。肖像画はWikimedia Commonsから表示しており、出典とライセンスは各ページに記しています。</p>
+<p>読む画面の構成は <a href="https://reader.humanitext.ai/">Humanitext Reader</a> に学びました。</p></div>
+</div></footer>
 <script>
-{
-const B=[{h:"works/care-of-the-patient.html",t:"患者のケア",e:"The Care of the Patient",a:"フランシス・W・ピーボディ",y:"1927年",d:"「病気の治療は非人格的でよい。患者のケアは徹頭徹尾、個人的でなければならない」。ハーバードの医学生に向けた、患者中心の医療の原点とされる講演。全27段落の全訳。"}];
-const S=[
-{t:"医師と患者(残る3篇)",a:"フランシス・W・ピーボディ",y:"1923〜1927年",d:"「一般公衆とかかりつけ医」「医師と検査室」「臨床の魂」。"},
-{t:"医の倫理",a:"トマス・パーシヴァル",y:"1803年",d:"病院医の行動規範を条文にまとめ、米国医師会の倫理綱領の土台となった本。"},
-{t:"医師の義務と資格についての講義",a:"ジョン・グレゴリー",y:"1772年",d:"医師の徳としての「共感」を論じた、近代医療倫理の出発点。"},
-{t:"著作集(抄)",a:"トマス・シデナム",y:"17世紀",d:"病気を自然誌のように観察した「英国のヒポクラテス」。"}
-];
-const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById('shelf').innerHTML=B.map(b=>`<a class="book" href="${b.h}"><div class="y">${esc(b.a)} · ${esc(b.y)}</div><h3>${esc(b.t)}</h3><div class="y" style="font-family:'EB Garamond',serif;font-style:italic;font-size:15px">${esc(b.e)}</div><p>${esc(b.d)}</p><p style="color:var(--acc)">読む →</p></a>`).join('');
-document.getElementById('soon').innerHTML=S.map(b=>`<div class="book soon"><div class="y">${esc(b.a)} · ${esc(b.y)}</div><h3>${esc(b.t)}</h3><span class="st no">準備中</span><p>${esc(b.d)}</p></div>`).join('');
-}
+(()=>{const q=document.getElementById('q'),tabs=[...document.querySelectorAll('.tabs button')],chips=[...document.querySelectorAll('.chips button')];
+let r='all',c=null;
+function run(){const t=q.value.trim().toLowerCase();let any=0;
+document.querySelectorAll('.alist li').forEach(li=>{const ok=(!t||li.dataset.h.includes(t))&&(r==='all'||li.dataset.r===r)&&(!c||li.dataset.c===c);li.hidden=!ok;if(ok)any++});
+document.querySelectorAll('.group').forEach(g=>g.hidden=![...g.querySelectorAll('li')].some(li=>!li.hidden));
+document.getElementById('empty').hidden=!!any}
+q.addEventListener('input',run);
+tabs.forEach(b=>b.onclick=()=>{r=b.dataset.r;tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));run()});
+chips.forEach(b=>b.onclick=()=>{c=c===b.dataset.c?null:b.dataset.c;chips.forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===c));run()});})();
 </script>
 </body>
 </html>
