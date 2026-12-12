@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>臨床古典対訳文庫</title>
+<meta name="claude:search" content="近代以降の医学の古典を、原文と日本語訳の対訳で読む図書室のトップページ。邦訳や文庫のない作品を中心に、書棚から作品を選んで読む。病棟を描いた挿絵と、刊行済み・準備中の作品の一覧がある。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Shippori+Mincho:wght@500;700;800&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a href="index.html"><b>臨床古典対訳文庫</b></a><span>Bedside Classics</span></header>
+
+<section class="hero band">
+<div class="wrap">
+<div>
+<h1>臨床古典対訳文庫</h1>
+<div class="en">Bedside Classics in Translation</div>
+<p class="lede">病む人の傍らに立った医師たちの言葉を、原文と日本語で並べて読む図書室です。まだ日本語で読めない作品、文庫で手に取れない作品から訳していきます。</p>
+</div>
+<svg viewBox="0 0 560 360" role="img" aria-label="窓から光の差す病棟と、ベッドの脇に置かれた開いた本の挿絵">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9d6"/><stop offset="1" stop-color="#ffffff" stop-opacity=".5"/></linearGradient></defs>
+<rect width="560" height="360" fill="#8e1024"/>
+<rect y="250" width="560" height="110" fill="#6a0a1b"/>
+<g fill="url(#w)" opacity=".85"><rect x="60" y="36" width="70" height="150" rx="35"/><rect x="245" y="36" width="70" height="150" rx="35"/><rect x="430" y="36" width="70" height="150" rx="35"/></g>
+<g fill="#fff" opacity=".07"><polygon points="60,186 130,186 200,250 80,250"/><polygon points="245,186 315,186 385,250 265,250"/></g>
+<g><rect x="70" y="196" width="9" height="80" fill="#fff"/><rect x="74" y="220" width="200" height="30" rx="6" fill="#fff"/><rect x="74" y="246" width="200" height="10" fill="#f0d2cc"/><rect x="86" y="208" width="48" height="18" rx="9" fill="#f9f1f0"/><rect x="266" y="252" width="7" height="26" fill="#fff"/><ellipse cx="172" cy="284" rx="110" ry="7" fill="#000" opacity=".2"/></g>
+<g><rect x="330" y="226" width="110" height="10" rx="2" fill="#3a0610"/><rect x="336" y="236" width="6" height="50" fill="#3a0610"/><rect x="428" y="236" width="6" height="50" fill="#3a0610"/>
+<path d="M346 224 q30 -16 39 -2 q9 -14 39 2 v-4 q-30 -14 -39 0 q-9 -14 -39 0z" fill="#fff"/><path d="M385 222 v-16" stroke="#fff" stroke-width="1.5"/></g>
+<text x="385" y="318" fill="#fff" opacity=".85" font-family="EB Garamond,serif" font-style="italic" font-size="16" text-anchor="middle">for the healing of the nations</text>
+</svg>
+</div>
+</section>
+
+<main class="band"><div class="wrap">
+<h2 style="margin-top:0">書棚</h2>
+<p class="ed">翻訳はClaudeによる試訳で、専門家の校閲を経ていません。原文はすべてパブリックドメインです。</p>
+<div class="shelf" id="shelf"></div>
+<h2>このあと並ぶ予定の本</h2>
+<p class="ed">2026年12月時点で、日本語の書籍として刊行されたものが見つからなかった作品です。</p>
+<div class="shelf" id="soon"></div>
+</div></main>
+
+<footer class="band"><div class="wrap">臨床古典対訳文庫 · 試作版</div></footer>
+
+<script>
+{
+const B=[{h:"works/care-of-the-patient.html",t:"患者のケア",e:"The Care of the Patient",a:"フランシス・W・ピーボディ",y:"1927年",d:"「病気の治療は非人格的でよい。患者のケアは徹頭徹尾、個人的でなければならない」。ハーバードの医学生に向けた、患者中心の医療の原点とされる講演。全27段落の全訳。"}];
+const S=[
+{t:"医師と患者(残る3篇)",a:"フランシス・W・ピーボディ",y:"1923〜1927年",d:"「一般公衆とかかりつけ医」「医師と検査室」「臨床の魂」。"},
+{t:"医の倫理",a:"トマス・パーシヴァル",y:"1803年",d:"病院医の行動規範を条文にまとめ、米国医師会の倫理綱領の土台となった本。"},
+{t:"医師の義務と資格についての講義",a:"ジョン・グレゴリー",y:"1772年",d:"医師の徳としての「共感」を論じた、近代医療倫理の出発点。"},
+{t:"著作集(抄)",a:"トマス・シデナム",y:"17世紀",d:"病気を自然誌のように観察した「英国のヒポクラテス」。"}
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('shelf').innerHTML=B.map(b=>`<a class="book" href="${b.h}"><div class="y">${esc(b.a)} · ${esc(b.y)}</div><h3>${esc(b.t)}</h3><div class="y" style="font-family:'EB Garamond',serif;font-style:italic;font-size:15px">${esc(b.e)}</div><p>${esc(b.d)}</p><p style="color:var(--acc)">読む →</p></a>`).join('');
+document.getElementById('soon').innerHTML=S.map(b=>`<div class="book soon"><div class="y">${esc(b.a)} · ${esc(b.y)}</div><h3>${esc(b.t)}</h3><span class="st no">準備中</span><p>${esc(b.d)}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
