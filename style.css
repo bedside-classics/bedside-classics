@@ -226,3 +226,7 @@ footer p{margin:6px 0}
 }
 @media (max-width:520px){.wrap{padding:0 18px}.navlink{display:none}.feat .arow{grid-template-columns:64px 1fr}.feat .thumb,.feat .mono{width:64px;height:80px}.arow .side{grid-column:2}}
 .e:lang(la){font-feature-settings:"locl" 0}
+.pp .e .t{display:none}
+body.l-en .pp .e .o{display:none}
+body.l-en .pp .e .t{display:block}
+.pp .e .t.na{font-family:var(--sans);font-size:13px;color:var(--mute)}
